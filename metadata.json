@@ -1,0 +1,7 @@
+{
+  "name": "Industrial Data Analysis Dashboard",
+  "description": "A high-end industrial data visualization dashboard featuring Laser Particle Analysis, Synthesis Monitoring, and Quantitative Model Display with a futuristic dark theme.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
